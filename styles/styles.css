@@ -597,7 +597,7 @@ body {
   font-family: var(--body-font-family);
   line-height: 1.6;
   color: var(--text-color);
-  background-color: var(--highlight-light-background-color);
+  background-color: red;
   display: none;
   overflow-wrap: break-word;
 }
